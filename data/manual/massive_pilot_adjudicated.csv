@@ -1,0 +1,61 @@
+task_id,source_id,collection_scenario,text,text_norm,andrey_label,egor_label,egor_note,andrey_lead_time,egor_lead_time,final_label,status,reason
+T001,M031,S1,Будильник на завтра на 6 утра,будильник на завтра на 6 утра,alarm_set,alarm_set,,4.986,434.079,alarm_set,accepted,exact_agreement
+T002,M241,S1,Будильник на 7 утра завтра,будильник на 7 утра завтра,alarm_set,alarm_set,,3.118,34.049,alarm_set,accepted,exact_agreement
+T003,M255,S3,Выруби будильник на 7,выруби будильник на 7,alarm_remove,alarm_remove,,8.002,3.557,alarm_remove,accepted,exact_agreement
+T004,M082,S4,Добавь в календарь встречу завтра в 5,добавь в календарь встречу завтра в 5,calendar_set,calendar_set,,5.052,9.172,calendar_set,accepted,exact_agreement
+T005,M035,S5,Что у меня стоит на завтра?,что у меня стоит на завтра?,Неоднозначно,calendar_query,"Неоднозначно: не указано, речь о будильнике или событии календаря.",29.837,41.413,Неоднозначно,excluded_ambiguous,both_flagged_ambiguous_in_label_or_note
+T006,M092,S2,На сколько у меня будильники стоят?,на сколько у меня будильники стоят?,alarm_query,alarm_query,,8.389,7.045,alarm_query,accepted,exact_agreement
+T007,M085,S1,Поставь будильник завтра на 10 утра,поставь будильник завтра на 10 утра,alarm_set,alarm_set,,2.401,3.044,alarm_set,accepted,exact_agreement
+T008,M167,S5,"Напомни, что у меня завтра по делам","напомни, что у меня завтра по делам",calendar_query,calendar_query,,3.218,4.489,calendar_query,accepted,exact_agreement
+T009,M103,S1,Заведи будильник на завтра на 9 утра,заведи будильник на завтра на 9 утра,alarm_set,alarm_set,,2.986,3.242,alarm_set,accepted,exact_agreement
+T010,M188,S2,"Посмотри, есть ли у меня будильники","посмотри, есть ли у меня будильники",alarm_query,alarm_query,,2.77,2.495,alarm_query,accepted,exact_agreement
+T011,M047,S5,Есть что-нибудь завтра в календаре?,есть что-нибудь завтра в календаре?,calendar_query,calendar_query,,2.819,3.224,calendar_query,accepted,exact_agreement
+T012,M237,S3,"Удали тот, который на 10","удали тот, который на 10",Неоднозначно,alarm_remove,"Неоднозначно: не указано, речь о будильнике или событии календаря.",5.136,8.176,Неоднозначно,excluded_ambiguous,both_flagged_ambiguous_in_label_or_note
+T013,M130,S4,Запиши встречу с другом в субботу в 2,запиши встречу с другом в субботу в 2,calendar_set,calendar_set,,2.518,3.487,calendar_set,accepted,exact_agreement
+T014,M074,S2,Сколько будильников у меня включено?,сколько будильников у меня включено?,alarm_query,alarm_query,,2.287,2.082,alarm_query,accepted,exact_agreement
+T015,M058,S4,Запиши встречу с девочками в субботу в 5,запиши встречу с девочками в субботу в 5,calendar_set,calendar_set,,2.988,2.531,calendar_set,accepted,exact_agreement
+T016,M125,S5,Что у меня завтра по делам?,что у меня завтра по делам?,calendar_query,calendar_query,,13.652,3.117,calendar_query,accepted,exact_agreement
+T017,M148,S4,Добавь встречу завтра в 18:30,добавь встречу завтра в 18:30,calendar_set,calendar_set,,2.45,3.709,calendar_set,accepted,exact_agreement
+T018,M106,S4,Добавь в календарь встречу в субботу в 6,добавь в календарь встречу в субботу в 6,calendar_set,calendar_set,,3.739,17.642,calendar_set,accepted,exact_agreement
+T019,M063,S3,Удали будильник на 9,удали будильник на 9,alarm_remove,alarm_remove,,4.523,3.135,alarm_remove,accepted,exact_agreement
+T020,M272,S2,"Можешь показать, какие у меня будильники?","можешь показать, какие у меня будильники?",alarm_query,alarm_query,,3.838,3.879,alarm_query,accepted,exact_agreement
+T021,M018,S6,Удали завтрашнюю встречу с коллегой,удали завтрашнюю встречу с коллегой,calendar_remove,calendar_remove,,2.853,6.057,calendar_remove,accepted,exact_agreement
+T022,M007,S1,Поставь будильник на завтра на полвосьмого,поставь будильник на завтра на полвосьмого,alarm_set,alarm_set,,3.768,5.124,alarm_set,accepted,exact_agreement
+T023,M205,S1,На завтра будильник на 6:45 поставь,на завтра будильник на 6:45 поставь,alarm_set,alarm_set,,2.888,5.359,alarm_set,accepted,exact_agreement
+T024,M014,S2,Какие будильники включены?,какие будильники включены?,alarm_query,alarm_query,,2.286,2.13,alarm_query,accepted,exact_agreement
+T025,M034,S4,Запланируй встречу завтра в 5 вечера,запланируй встречу завтра в 5 вечера,calendar_set,calendar_set,,2.384,5.186,calendar_set,accepted,exact_agreement
+T026,M003,S3,Убери будильник на 8 часов,убери будильник на 8 часов,alarm_remove,alarm_remove,,2.17,2.13,alarm_remove,accepted,exact_agreement
+T027,M037,S1,Разбуди завтра в 9,разбуди завтра в 9,alarm_set,alarm_set,,2.503,2.477,alarm_set,accepted,exact_agreement
+T028,M043,S1,Поставь на 8 утра завтра,поставь на 8 утра завтра,Неоднозначно,alarm_set,"Неоднозначно: не указано, речь о будильнике или событии календаря.",3.302,6.618,Неоднозначно,excluded_ambiguous,both_flagged_ambiguous_in_label_or_note
+T029,M040,S4,Запиши встречу в пятницу в 6 вечера,запиши встречу в пятницу в 6 вечера,calendar_set,calendar_set,,5.053,5.118,calendar_set,accepted,exact_agreement
+T030,M150,S6,Отмени встречу завтра в полседьмого,отмени встречу завтра в полседьмого,calendar_remove,calendar_remove,,4.502,3.854,calendar_remove,accepted,exact_agreement
+T031,M111,S3,Удали будильник на 7 утра,удали будильник на 7 утра,alarm_remove,alarm_remove,,2.334,3.195,alarm_remove,accepted,exact_agreement
+T032,M279,S3,Выключи будильник на 9 утра,выключи будильник на 9 утра,alarm_remove,alarm_remove,,2.893,3.636,alarm_remove,accepted,exact_agreement
+T033,M114,S6,Убери завтрашнюю встречу с другом,убери завтрашнюю встречу с другом,calendar_remove,calendar_remove,,2.236,6.974,calendar_remove,accepted,exact_agreement
+T034,M245,S5,Что завтра по календарю?,что завтра по календарю?,calendar_query,calendar_query,,2.256,4.282,calendar_query,accepted,exact_agreement
+T035,M090,S6,Убери встречу в четверг,убери встречу в четверг,calendar_remove,calendar_remove,,3.886,3.783,calendar_remove,accepted,exact_agreement
+T036,M240,S6,"Встречу в четверг удали, она отменяется","встречу в четверг удали, она отменяется",calendar_remove,calendar_remove,,3.033,3.587,calendar_remove,accepted,exact_agreement
+T037,M136,S4,Поставь встречу с друзьями на пятницу в 7 вечера,поставь встречу с друзьями на пятницу в 7 вечера,calendar_set,calendar_set,,3.438,6.601,calendar_set,accepted,exact_agreement
+T038,M080,S2,Какие будильники активны?,какие будильники активны?,alarm_query,alarm_query,,2.552,2.169,alarm_query,accepted,exact_agreement
+T039,M298,S4,Поставь встречу на завтра на 7 вечера,поставь встречу на завтра на 7 вечера,calendar_set,calendar_set,,3.155,10.231,calendar_set,accepted,exact_agreement
+T040,M270,S6,Убери встречу с другом,убери встречу с другом,calendar_remove,calendar_remove,,3.005,2.115,calendar_remove,accepted,exact_agreement
+T041,M268,S4,Добавь встречу с другом завтра в 16:00,добавь встречу с другом завтра в 16:00,calendar_set,calendar_set,,2.835,5.034,calendar_set,accepted,exact_agreement
+T042,M091,S1,Разбуди меня завтра часов в 8,разбуди меня завтра часов в 8,alarm_set,alarm_set,,2.136,4.101,alarm_set,accepted,exact_agreement
+T043,M275,S5,А что у меня завтра запланировано?,а что у меня завтра запланировано?,calendar_query,calendar_query,,2.584,3.051,calendar_query,accepted,exact_agreement
+T044,M017,S5,Что у меня завтра по планам?,что у меня завтра по планам?,calendar_query,calendar_query,,2.268,2.566,calendar_query,accepted,exact_agreement
+T045,M209,S5,Покажи календарь на завтра,покажи календарь на завтра,calendar_query,calendar_query,,2.371,1.666,calendar_query,accepted,exact_agreement
+T046,M036,S6,Удали встречу на завтра в 5,удали встречу на завтра в 5,calendar_remove,calendar_remove,,2.233,2.05,calendar_remove,accepted,exact_agreement
+T047,M113,S5,Чё у меня завтра запланировано?,чё у меня завтра запланировано?,calendar_query,calendar_query,,3.938,2.964,calendar_query,accepted,exact_agreement
+T048,M008,S2,"Посмотри, на сколько у меня будильники заведены","посмотри, на сколько у меня будильники заведены",alarm_query,alarm_query,,2.185,5.467,alarm_query,accepted,exact_agreement
+T049,M165,S3,"Убери тот, который на 8 утра","убери тот, который на 8 утра",Неоднозначно,alarm_remove,"Неоднозначно: не указано, речь о будильнике или событии календаря.",3.485,5.404999999999999,Неоднозначно,excluded_ambiguous,both_flagged_ambiguous_in_label_or_note
+T050,M264,S6,Отмени встречу в понедельник в 10,отмени встречу в понедельник в 10,calendar_remove,calendar_remove,,2.603,5.967,calendar_remove,accepted,exact_agreement
+T051,M254,S2,Есть какие-нибудь будильники включённые?,есть какие-нибудь будильники включённые?,alarm_query,alarm_query,,9.666,6.305,alarm_query,accepted,exact_agreement
+T052,M093,S3,Выключи будильник на 7,выключи будильник на 7,alarm_remove,alarm_remove,,2.721,2.614,alarm_remove,accepted,exact_agreement
+T053,M149,S5,Есть что-то на завтра запланированное?,есть что-то на завтра запланированное?,calendar_query,calendar_query,,2.453,3.136,calendar_query,accepted,exact_agreement
+T054,M177,S3,Удали будильник на 10 часов,удали будильник на 10 часов,alarm_remove,alarm_remove,,3.604,4.911,alarm_remove,accepted,exact_agreement
+T055,M224,S2,"Проверь, какие у меня стоят будильники","проверь, какие у меня стоят будильники",alarm_query,alarm_query,,2.9,2.072,alarm_query,accepted,exact_agreement
+T056,M183,S3,Убери на семь утра,убери на семь утра,Неоднозначно,alarm_remove,"Неоднозначно: не указано, речь о будильнике или событии календаря.",4.001,4.008,Неоднозначно,excluded_ambiguous,both_flagged_ambiguous_in_label_or_note
+T057,M049,S1,Поставь будильник на завтра на 10,поставь будильник на завтра на 10,alarm_set,alarm_set,,2.071,4.014,alarm_set,accepted,exact_agreement
+T058,M030,S6,Отмени встречу с подругой в субботу,отмени встречу с подругой в субботу,calendar_remove,calendar_remove,,7.736,3.297,calendar_remove,accepted,exact_agreement
+T059,M032,S2,Какие будильники стоят?,какие будильники стоят?,alarm_query,alarm_query,,3.501,4.174,alarm_query,accepted,exact_agreement
+T060,M078,S6,Удали встречу на субботу,удали встречу на субботу,calendar_remove,calendar_remove,,4.37,4.178,calendar_remove,accepted,exact_agreement

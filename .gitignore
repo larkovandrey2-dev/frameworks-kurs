@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+colab_upload/
+docs/journal_drafts.md
+scripts/
+notebooks/05_massive_experiments_colab.ipynb
+data/manual/massive_batch2_key.csv
+data/manual/smartdoc/*.zip

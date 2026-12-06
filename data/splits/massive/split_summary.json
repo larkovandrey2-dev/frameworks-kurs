@@ -1,0 +1,64 @@
+{
+  "seed": 42,
+  "original_counts": {
+    "train": 2078,
+    "validation": 344,
+    "test": 498,
+    "total": 2920
+  },
+  "dev_clean_count": 2396,
+  "dev_unique_texts": 2337,
+  "dev_excluded_count": 26,
+  "dev_excluded_reasons": {
+    "overlap_with_official_test": 24,
+    "conflicting_labels_for_same_text": 2
+  },
+  "test_count": 498,
+  "test_unique_texts": 495,
+  "leakage_dev_vs_test": 0,
+  "leakage_between_folds": 0,
+  "fold_sizes": {
+    "0": 479,
+    "1": 481,
+    "2": 478,
+    "3": 481,
+    "4": 477
+  },
+  "dev_class_counts": {
+    "alarm_query": 147,
+    "alarm_remove": 92,
+    "alarm_set": 205,
+    "calendar_query": 664,
+    "calendar_remove": 350,
+    "calendar_set": 938
+  },
+  "test_class_counts": {
+    "alarm_query": 34,
+    "alarm_remove": 21,
+    "alarm_set": 41,
+    "calendar_query": 126,
+    "calendar_remove": 67,
+    "calendar_set": 209
+  },
+  "synthetic_target_bank": 3000,
+  "synthetic_quotas_by_class": {
+    "alarm_query": 184,
+    "alarm_remove": 115,
+    "alarm_set": 257,
+    "calendar_query": 831,
+    "calendar_remove": 438,
+    "calendar_set": 1175
+  },
+  "manual_pilot": {
+    "total": 60,
+    "accepted": 55,
+    "excluded_ambiguous": 5,
+    "agreement": 0.9167,
+    "cohen_kappa": 0.901639
+  },
+  "manual_batch2": {
+    "remaining_unique": 213,
+    "overlaps_orig_train": 1,
+    "overlaps_orig_test": 0
+  }
+}

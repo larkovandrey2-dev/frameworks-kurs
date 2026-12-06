@@ -1,0 +1,27 @@
+id,utt,text_norm,intent,orig_partition,exclude_reason
+410,на какое время установлены мои будильники,на какое время установлены мои будильники,alarm_query,train,overlap_with_official_test
+537,поставь будильник на девять утра,поставь будильник на девять утра,alarm_set,train,overlap_with_official_test
+2194,установить будильник,установить будильник,alarm_set,train,overlap_with_official_test
+2277,будильник на десять утра,будильник на десять утра,alarm_set,train,overlap_with_official_test
+2956,на какое время установлены мои будильники,на какое время установлены мои будильники,alarm_query,train,overlap_with_official_test
+3764,поставь будильник на девять утра,поставь будильник на девять утра,alarm_set,train,overlap_with_official_test
+3977,разбуди меня в восемь утра,разбуди меня в восемь утра,alarm_set,train,overlap_with_official_test
+5042,установи будильник на двенадцать дня,установи будильник на двенадцать дня,alarm_set,train,overlap_with_official_test
+6470,какое у меня расписание на день,какое у меня расписание на день,calendar_query,train,overlap_with_official_test
+6899,удали все события из моего календаря,удали все события из моего календаря,calendar_remove,train,overlap_with_official_test
+6996,удали следующее событие,удали следующее событие,calendar_remove,train,overlap_with_official_test
+7001,создай событие,создай событие,calendar_set,train,overlap_with_official_test
+7121,можешь повторить это событие,можешь повторить это событие,calendar_set,train,overlap_with_official_test
+7379,пожалуйста покажи сегодняшнюю встречу с клиентами,пожалуйста покажи сегодняшнюю встречу с клиентами,calendar_query,train,overlap_with_official_test
+7649,удали все записи из календаря,удали все записи из календаря,calendar_remove,train,overlap_with_official_test
+8440,удали все события из моего календаря,удали все события из моего календаря,calendar_remove,train,overlap_with_official_test
+8492,как выглядит моё расписание сегодня,как выглядит моё расписание сегодня,calendar_query,train,overlap_with_official_test
+8727,сотри все события,сотри все события,calendar_remove,train,overlap_with_official_test
+8813,пожалуйста очисти мой календарь,пожалуйста очисти мой календарь,calendar_remove,train,overlap_with_official_test
+8855,удали все записи из календаря,удали все записи из календаря,calendar_remove,train,overlap_with_official_test
+8889,удали это,удали это,calendar_remove,train,overlap_with_official_test
+9090,удали все события в календаре,удали все события в календаре,calendar_remove,train,overlap_with_official_test
+232,поставь будильник на шесть утра,поставь будильник на шесть утра,alarm_set,validation,overlap_with_official_test
+8072,есть ли у меня свидание в пятницу,есть ли у меня свидание в пятницу,calendar_query,validation,overlap_with_official_test
+4699,напоминание,напоминание,alarm_set,train,conflicting_labels_for_same_text
+6511,напоминание,напоминание,calendar_set,train,conflicting_labels_for_same_text

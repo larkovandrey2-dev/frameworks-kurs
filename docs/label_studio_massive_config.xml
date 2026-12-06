@@ -1,0 +1,16 @@
+<View>
+  <Header value="Выберите намерение команды (горячие клавиши 1-9)"/>
+  <Text name="text" value="$text"/>
+  <Choices name="intent" toName="text" choice="single" required="true" showInLine="false">
+    <Choice value="alarm_set" hotkey="1"/>
+    <Choice value="alarm_query" hotkey="2"/>
+    <Choice value="alarm_remove" hotkey="3"/>
+    <Choice value="calendar_set" hotkey="4"/>
+    <Choice value="calendar_query" hotkey="5"/>
+    <Choice value="calendar_remove" hotkey="6"/>
+    <Choice value="Неоднозначно" hotkey="7"/>
+    <Choice value="Вне задачи" hotkey="8"/>
+    <Choice value="Несколько намерений" hotkey="9"/>
+  </Choices>
+  <TextArea name="comment" toName="text" placeholder="Комментарий (если спорный случай)" maxSubmissions="1" rows="2"/>
+</View>

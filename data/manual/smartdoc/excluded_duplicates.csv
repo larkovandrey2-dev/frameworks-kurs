@@ -1,0 +1,17 @@
+﻿excluded_id,kept_id,source_filename,reason
+A056,A001,photo_56_2026-11-16_23-04-54.jpg,exact_bytes
+A057,A002,photo_57_2026-11-16_23-04-54.jpg,same_capture_crop_rotation_resize
+A058,A003,photo_58_2026-11-16_23-04-54.jpg,exact_bytes
+A059,A004,photo_59_2026-11-16_23-04-54.jpg,exact_bytes
+A060,A005,photo_60_2026-11-16_23-04-54.jpg,same_capture_crop_rotation_resize
+A061,A006,photo_61_2026-11-16_23-04-54.jpg,same_capture_crop_rotation_resize
+A062,A007,photo_62_2026-11-16_23-04-54.jpg,same_capture_crop_rotation_resize
+A063,A008,photo_63_2026-11-16_23-04-54.jpg,same_capture_crop_rotation_resize
+A064,A012,photo_64_2026-11-16_23-04-54.jpg,same_capture_crop_rotation_resize
+A065,A011,photo_65_2026-11-16_23-04-54.jpg,same_capture_crop_rotation_resize
+A066,A010,photo_66_2026-11-16_23-04-54.jpg,exact_bytes
+A067,A009,photo_67_2026-11-16_23-04-54.jpg,same_capture_crop_rotation_resize
+A069,A015,photo_69_2026-11-16_23-04-54.jpg,exact_bytes
+A070,A014,photo_70_2026-11-16_23-04-54.jpg,same_capture_crop_rotation_resize
+A071,A013,photo_71_2026-11-16_23-04-54.jpg,same_capture_crop_rotation_resize
+B001,A100,photo_1_2026-11-16_23-05-46.jpg,exact_bytes
